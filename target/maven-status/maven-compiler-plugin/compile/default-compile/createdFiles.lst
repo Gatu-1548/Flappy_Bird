@@ -1,0 +1,5 @@
+com\graphics\Tuberia.class
+com\graphics\Bird.class
+com\graphics\AppFlappyBird.class
+com\graphics\SoundManager.class
+com\graphics\Renderer.class
